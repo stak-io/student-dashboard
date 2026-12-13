@@ -30,4 +30,5 @@ The dashboard displays student course information, including course names, instr
 Click here: https://stak-io.github.io/student-dashboard
 
 
+
 This project was created to practise React components and props by building a simple student dashboard. It demonstrates how reusable components make code cleaner, more organized, and easier to maintain.
